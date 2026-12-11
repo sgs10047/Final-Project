@@ -1,0 +1,168 @@
+@font-face {
+    font-family: 'Bebas Neue';
+    src: url('fonts/BebasNeue-Regular.ttf') format('truetype');
+}
+
+h1 a:link, h1 a:visited { color: #111111; }
+h1 a span { color: #4a6b84; } 
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 1.1em;
+  color: #111111;
+}
+
+#container {
+  max-width: 60em;
+  margin: auto;
+}
+
+header, main, footer {
+  padding: 1em;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+}
+
+nav {
+  display: flex;
+  gap: 1.5em;
+}
+h1, h2, h3, nav {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: normal;
+}
+
+h1 {
+  font-size: 2.2em;
+  margin: 0;
+}
+
+h1 a {
+  text-decoration: none;
+}
+
+h2 {
+  font-size: 3em;
+  margin: 0 0 0.5em 0;
+}
+
+h3 {
+  font-size: 2em;
+}
+
+p {
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+.tag {
+  color: #4a6b84;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+a:link, a:visited {
+  color: #4a6b84;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:active {
+  color: #111111;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5em;
+}
+
+img, video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 45em) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  main {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.page-title {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.numbers {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 1.25em;
+  background-color: #f2f2f2;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+}
+
+.numbers h3 {
+  margin-top: 0;
+}
+
+#next-button {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.2em;
+  padding: 0.7em 1em;
+  margin-top: 0.75em;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  background-color: #4a6b84;
+  color: white;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 1em;
+}
+
+.stat-num {
+  display: block;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 3em;
+  line-height: 1;
+  color: #4a6b84;
+}
+
+.home, .about {
+  min-height: 70vh;
+  align-items: center;
+}
+
+.home h2 {
+  font-size: 3.5em;
+  line-height: 1.1;
+}
+
+.home h2 span {
+  color: #4a6b84;
+}
+/* I saw inspiration from another portfolio website to add a box shadow but I didn't know how to do it so I had google's ai help me. */
+.home img {
+  box-shadow: -15px -15px 0 #4a6b84;
+}
+
